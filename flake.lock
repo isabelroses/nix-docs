@@ -84,11 +84,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1795926043,
-        "narHash": "sha256-tkKGb3AfiW2OQRhLddAGKZucJ/Q9S8pKH9wdGpwULpU=",
+        "lastModified": 1796040628,
+        "narHash": "sha256-tv775uBjYhLLGi7rUFRc+uziNeg3bnxrM8k8Z6Q4PuI=",
         "owner": "extersia-org",
         "repo": "pkgs",
-        "rev": "43c9057582a7cee138f3a61801861c93db2f7d8f",
+        "rev": "afd6a590362af02328bd6e4ac49784060be2998e",
         "type": "github"
       },
       "original": {
@@ -474,11 +474,11 @@
     },
     "nixpkgs_2": {
       "locked": {
-        "lastModified": 1795897506,
-        "narHash": "sha256-1uN1gTtgKX8yFU7r9oRTc9s+zfah6gVDmqkAItURGeg=",
-        "rev": "9de57ddbd4f8f6001f08020a2db0187e2e499888",
+        "lastModified": 1795959198,
+        "narHash": "sha256-5EFZaov0q2rc2+iyo6SZwY8qZcJ/TjB0v9i/UniJoZI=",
+        "rev": "d9479961b0aad699cf4ab2f6b5b4d8751dabeaea",
         "type": "tarball",
-        "url": "https://releases.nixos.org/nixpkgs/nixpkgs-27.05pre1132187.9de57ddbd4f8/nixexprs.tar.xz"
+        "url": "https://releases.nixos.org/nixpkgs/nixpkgs-27.05pre1132592.d9479961b0aa/nixexprs.tar.xz"
       },
       "original": {
         "type": "tarball",
@@ -677,11 +677,11 @@
         "timeless-fonts-src": "timeless-fonts-src"
       },
       "locked": {
-        "lastModified": 1795883723,
-        "narHash": "sha256-8ZNBGTZco1OtQ4Ms09GMHmOhnj2faSOWPBufwNvWZQ4=",
+        "lastModified": 1796031063,
+        "narHash": "sha256-AoRNAfbRsYFKzt2eoWvkjX3XcyXugHLpPQOPSGAUzfc=",
         "ref": "refs/heads/master",
-        "rev": "b914043790ea9242190de1efb8c11b39b0998d43",
-        "revCount": 6790,
+        "rev": "4f37a4da9bf3c0f18b0f930b41a064f445c19c0a",
+        "revCount": 6799,
         "type": "git",
         "url": "https://tangled.org/tangled.org/core"
       },
@@ -710,11 +710,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1795951092,
-        "narHash": "sha256-Gt53FxuNyd3D7kt8ki/euQk7qRvTDc8qZfnmc/oDq7M=",
+        "lastModified": 1796040061,
+        "narHash": "sha256-fiv7DvGsmOqvQFS1jZNKRJUp+HKSc7XxWIGwyhfkK18=",
         "ref": "refs/heads/main",
-        "rev": "f69f72e8f43ef77a73d338610e41e5de8a2c6be6",
-        "revCount": 732,
+        "rev": "8846bec3ec948ee58057632467e1f347b4527585",
+        "revCount": 733,
         "type": "git",
         "url": "https://tangled.org/tranquil.farm/tranquil-pds"
       },
