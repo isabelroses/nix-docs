@@ -84,11 +84,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1796129077,
-        "narHash": "sha256-Do7qysjSWEcWixCnTmKjMnveCg3bvZS5K7Y9rNkGnTY=",
+        "lastModified": 1796237745,
+        "narHash": "sha256-MxnMV+6UNXqBaWS/uHYvOVTpaQCqC06BzOtFccRo15U=",
         "owner": "extersia-org",
         "repo": "pkgs",
-        "rev": "67fd4e752bd0709ae1b3556d25c8a3991595e0c1",
+        "rev": "d2285c3dacc7ce0218aa4ccc2f7f78a15657ca2f",
         "type": "github"
       },
       "original": {
@@ -258,11 +258,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1796066311,
-        "narHash": "sha256-eJpMNE/0ncEv/deNrr8wxhF4E/LZqHeDFDOkumUoR8c=",
+        "lastModified": 1796230872,
+        "narHash": "sha256-9a7gXi6n3D0sDrTLAxe7nPuGnORAJLEUD5RdYAnQaIs=",
         "owner": "nix-community",
         "repo": "home-manager",
-        "rev": "84b10ba48b25ae0e8a87867684e5f025f550db58",
+        "rev": "143473a3f5ea6e53c3b3160ea2fa1bf0d57c2440",
         "type": "github"
       },
       "original": {
@@ -474,11 +474,11 @@
     },
     "nixpkgs_2": {
       "locked": {
-        "lastModified": 1796020869,
-        "narHash": "sha256-cz+smfRvoExHTYYbJfw+1pm6BcXZlK5redY2ukHI77g=",
-        "rev": "7687e73ff4391c39d61e37f5628756e47bfb0cdf",
+        "lastModified": 1796090349,
+        "narHash": "sha256-Nk+eBvdls+yiU9jMbA5oNgWcqnMhd3heBx+e1hha4UI=",
+        "rev": "478c8314389ef60a6286b825d8ab363ab62f73bd",
         "type": "tarball",
-        "url": "https://releases.nixos.org/nixpkgs/nixpkgs-27.05pre1133038.7687e73ff439/nixexprs.tar.xz"
+        "url": "https://releases.nixos.org/nixpkgs/nixpkgs-27.05pre1133810.478c8314389e/nixexprs.tar.xz"
       },
       "original": {
         "type": "tarball",
@@ -677,11 +677,11 @@
         "timeless-fonts-src": "timeless-fonts-src"
       },
       "locked": {
-        "lastModified": 1796158776,
-        "narHash": "sha256-KLms2HCLM2ZtKRz88JTjGlrEhk0tJe80PNMD9jFFSMw=",
+        "lastModified": 1796262768,
+        "narHash": "sha256-nswIYCAvUO1YlFEJiAMHj55Uo0RG2RiW/RXqS/MtQJc=",
         "ref": "refs/heads/master",
-        "rev": "b61da665460e18b304ffa471c32245bcf726ab60",
-        "revCount": 6849,
+        "rev": "f0dba6393516f05f557d2ec7721508298ff6b121",
+        "revCount": 6907,
         "type": "git",
         "url": "https://tangled.org/tangled.org/core"
       },
