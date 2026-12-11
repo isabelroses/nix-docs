@@ -84,11 +84,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1796903818,
-        "narHash": "sha256-ANbQ6Tw5GGOFBlhUQMnx+xpKA3U7pD3cglS9Dv8rpYc=",
+        "lastModified": 1796992346,
+        "narHash": "sha256-WScAkY3msUBZ4b8Ai9Rn3NxXs+4MldIkop1nXrXW3fc=",
         "owner": "extersia-org",
         "repo": "pkgs",
-        "rev": "c360af1f29a64806700efd4951a5494a190b9977",
+        "rev": "5b44e302e566cc373ebd6044e802ad3c6ff0950c",
         "type": "github"
       },
       "original": {
@@ -490,11 +490,11 @@
     },
     "nixpkgs_2": {
       "locked": {
-        "lastModified": 1796739320,
-        "narHash": "sha256-/x8d4PRON8Hla+QqnVZEWD9ltn1/F8QF506et/fsdSc=",
-        "rev": "9215894a320ddc5c43b6bae70a5aee66b7fe061a",
+        "lastModified": 1796878850,
+        "narHash": "sha256-qDlAwzbyYrbYm/PIKYPlpLKOV+fi2da5fuK0QT/69SM=",
+        "rev": "aa994752b26810444f71141fd14eb427c0748824",
         "type": "tarball",
-        "url": "https://releases.nixos.org/nixpkgs/nixpkgs-27.05pre1138872.9215894a320d/nixexprs.tar.xz"
+        "url": "https://releases.nixos.org/nixpkgs/nixpkgs-27.05pre1139721.aa994752b268/nixexprs.tar.xz"
       },
       "original": {
         "type": "tarball",
@@ -567,11 +567,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1796295246,
-        "narHash": "sha256-a791c+vqAYtTuo4Vlqun3Up/wya7S6bu1fm67fH19Oc=",
+        "lastModified": 1797001135,
+        "narHash": "sha256-a5H3wTI30KB2rQYln7TZCPWnZExuEWrzZ3baoytIfZU=",
         "owner": "simple-nixos-mailserver",
         "repo": "nixos-mailserver",
-        "rev": "2b861e9647772607810df270d7a69de448b2a8de",
+        "rev": "70afc8b5550692d1f6a6a9486fb9b729afc7134c",
         "type": "gitlab"
       },
       "original": {
@@ -694,11 +694,11 @@
         "timeless-fonts-src": "timeless-fonts-src"
       },
       "locked": {
-        "lastModified": 1796927755,
-        "narHash": "sha256-ZkidTU+nSzofJWjYiDsZ7z272IwHD+qrm70CWhMfCIg=",
+        "lastModified": 1797012990,
+        "narHash": "sha256-rPliNx2CXpwX91BK4b/mvPNRtRcftWozFlBXwidAnC0=",
         "ref": "refs/heads/master",
-        "rev": "c05def0137f6f4d97fbe0ab5ebc16082f4dce89e",
-        "revCount": 7213,
+        "rev": "734bb88f2164f3dbcbeb98eb49d04d611b324b89",
+        "revCount": 7226,
         "type": "git",
         "url": "https://tangled.org/tangled.org/core"
       },
