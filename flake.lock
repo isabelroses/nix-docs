@@ -49,11 +49,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1797128794,
-        "narHash": "sha256-amLPYDVKrfowdE02xQ+YUFSn2QRn4NUXAwZWQIaOyL4=",
+        "lastModified": 1797252359,
+        "narHash": "sha256-22TZjBtGy9roGhrz1kd/8Q8opk70P/y2jgX/uFmaJ30=",
         "owner": "nix-darwin",
         "repo": "nix-darwin",
-        "rev": "0f13334274c6c670d300fbe7d1fef7d806e43465",
+        "rev": "d49c4bc6b6e59b49a0096e8b3c53346c9d9af18a",
         "type": "github"
       },
       "original": {
@@ -84,11 +84,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1797158294,
-        "narHash": "sha256-80Oq78gSq/i+YJPyw+OSFAhuO4zOauYCvXNtqH1pw/E=",
+        "lastModified": 1797247293,
+        "narHash": "sha256-LACchaHzNBpDN0Wu8/3MnRbAYTN/6bEc/Of5dbD4w+M=",
         "owner": "extersia-org",
         "repo": "pkgs",
-        "rev": "f7671a9ab9179c1db676bfacebea373765f1e806",
+        "rev": "a23a77e2e14baa2967f3f9bc65593719aed39a95",
         "type": "github"
       },
       "original": {
@@ -567,11 +567,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1797123483,
-        "narHash": "sha256-KSB6NPIopdWml2DrW2Ar+oC1DQJZuwMFsUIoqyvG1/Y=",
+        "lastModified": 1797238502,
+        "narHash": "sha256-wlpWXEQh6S0njPkt4tF6QmmXJ3x5O86QhOmbMa++pbc=",
         "owner": "simple-nixos-mailserver",
         "repo": "nixos-mailserver",
-        "rev": "1cf224c55844c8a5cdc9cc2c8771a69b7539c733",
+        "rev": "9b28387e01b1b5064eb1d60749ec3afafd11c4ad",
         "type": "gitlab"
       },
       "original": {
@@ -694,11 +694,11 @@
         "timeless-fonts-src": "timeless-fonts-src"
       },
       "locked": {
-        "lastModified": 1797179078,
-        "narHash": "sha256-Sib+0Z9zUOqDYTB0l//8EPCZGMxUNlTRK/LOzL94s08=",
+        "lastModified": 1797277153,
+        "narHash": "sha256-f3ODw/Hjm/C0P31dqIhzsI621hwpQOjLoi9qhrKi6cQ=",
         "ref": "refs/heads/master",
-        "rev": "9dbdd3ea6d12ac00bc00668b6604b26879f27192",
-        "revCount": 7247,
+        "rev": "53d98ea83d1cc7c8043a36317a4aff3cefee9ba5",
+        "revCount": 7280,
         "type": "git",
         "url": "https://tangled.org/tangled.org/core"
       },
