@@ -84,11 +84,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1798170320,
-        "narHash": "sha256-rNQ4PRCebctXEQnmkOsgg6VhOB/sU7vN1jNbBEcQHBY=",
+        "lastModified": 1798256634,
+        "narHash": "sha256-6q59AdkcZ4jNqCkKFcND/Q2pT6swFLYJs0ZC64yyrUc=",
         "owner": "extersia-org",
         "repo": "pkgs",
-        "rev": "20262762fe0993e21d7aa90db04d1dcd60b24c46",
+        "rev": "10ec02c81a82ce9a43bbb30fefabd37b77f2ccfc",
         "type": "github"
       },
       "original": {
@@ -258,11 +258,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1798081427,
-        "narHash": "sha256-jG8yArUAT/y+3AZhlIkb5jQvKiLwk5zS7Osvq5U5FvY=",
+        "lastModified": 1798249372,
+        "narHash": "sha256-yM6W4sQ/zq3zhPxuGWHf+3YWEmdH2kLDiOzrBLToFt4=",
         "owner": "nix-community",
         "repo": "home-manager",
-        "rev": "46141248e1f027240150fe3c140c25ec66523efa",
+        "rev": "b6cc56a63aff4bbf35f9b147820d3ff55a4acdce",
         "type": "github"
       },
       "original": {
@@ -711,11 +711,11 @@
         "timeless-fonts-src": "timeless-fonts-src"
       },
       "locked": {
-        "lastModified": 1798099393,
-        "narHash": "sha256-+Y4EsoM6QDppTKU584IHGCMJHHqUyQFrtPlEw832dgo=",
+        "lastModified": 1798241309,
+        "narHash": "sha256-yR86Mj7d6ndY9E2UjYOA8SzAlpI13b4zlc8tecAZ1/s=",
         "ref": "refs/heads/master",
-        "rev": "b7fbcb9daa5687821ecafb14e40e7dc1dbcd0630",
-        "revCount": 7726,
+        "rev": "4d1fb87b42000396ce073d156833e16be0e3e1bf",
+        "revCount": 7727,
         "type": "git",
         "url": "https://tangled.org/tangled.org/core"
       },
